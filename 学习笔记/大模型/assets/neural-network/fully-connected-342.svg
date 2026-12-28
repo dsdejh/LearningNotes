@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="377" viewBox="0 0 880 377" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<title>全连接前馈网络，三个输入、四个隐藏神经元和两个输出</title>
+<rect width="880" height="377" rx="12" fill="#f9fbfe"/>
+<polyline points="164.92,105.91 403.89,88.61" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.08,88.09 402.39,92.78 401.81,84.7" fill="#7495ba"/>
+<polyline points="164.49,113.43 404.44,159.22" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.51,160.57 401.91,162.86 403.43,154.9" fill="#7495ba"/>
+<polyline points="162.41,119.99 407.04,231.04" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="413.59,234.01 403.72,233.98 407.07,226.6" fill="#7495ba"/>
+<polyline points="159.57,124.9 410.58,304.9" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="416.43,309.1 406.76,307.15 411.48,300.56" fill="#7495ba"/>
+<polyline points="162.97,195.35 406.33,99.29" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="413.03,96.65 406.14,103.72 403.17,96.19" fill="#7495ba"/>
+<polyline points="164.75,202.22 404.11,170.72" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.25,169.78 402.85,174.97 401.8,166.94" fill="#7495ba"/>
+<polyline points="164.75,209.78 404.11,241.28" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.25,242.22 401.8,245.06 402.85,237.03" fill="#7495ba"/>
+<polyline points="162.97,216.65 406.33,312.71" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="413.03,315.35 403.17,315.81 406.14,308.28" fill="#7495ba"/>
+<polyline points="159.57,287.1 410.58,107.1" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="416.43,102.9 411.48,111.44 406.76,104.85" fill="#7495ba"/>
+<polyline points="162.41,292.01 407.04,180.96" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="413.59,177.99 407.07,185.4 403.72,178.02" fill="#7495ba"/>
+<polyline points="164.49,298.57 404.44,252.78" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.51,251.43 403.43,257.1 401.91,249.14" fill="#7495ba"/>
+<polyline points="164.92,306.09 403.89,323.39" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.08,323.91 401.81,327.3 402.39,319.22" fill="#7495ba"/>
+<polyline points="468.52,91.25 708.4,135.44" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="715.48,136.75 705.9,139.1 707.36,131.13" fill="#4b908c"/>
+<polyline points="464.81,101.02 713.03,251.26" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="719.19,254.98 709.39,253.79 713.59,246.86" fill="#4b908c"/>
+<polyline points="468.91,163.72 707.91,144.85" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="715.09,144.28 706.44,149.03 705.8,140.95" fill="#4b908c"/>
+<polyline points="467.44,175.39 709.75,258.28" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="716.56,260.61 706.73,261.53 709.36,253.87" fill="#4b908c"/>
+<polyline points="467.44,236.61 709.75,153.72" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="716.56,151.39 709.36,158.13 706.73,150.47" fill="#4b908c"/>
+<polyline points="468.91,248.28 707.91,267.15" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="715.09,267.72 705.8,271.05 706.44,262.97" fill="#4b908c"/>
+<polyline points="464.81,310.98 713.03,160.74" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="719.19,157.02 713.59,165.14 709.39,158.21" fill="#4b908c"/>
+<polyline points="468.52,320.75 708.4,276.56" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="715.48,275.25 707.36,280.87 705.9,272.9" fill="#4b908c"/>
+<text x="136" y="34.480000000000004" font-size="22" font-weight="700" fill="#2058a3">输入层</text>
+<circle cx="136" cy="108" r="28" fill="#e8f1ff" stroke="#5489ca" stroke-width="2"/>
+<text x="136" y="116.16" font-size="24" font-weight="600" fill="#2058a3">x₁</text>
+<circle cx="136" cy="206" r="28" fill="#e8f1ff" stroke="#5489ca" stroke-width="2"/>
+<text x="136" y="214.16" font-size="24" font-weight="600" fill="#2058a3">x₂</text>
+<circle cx="136" cy="304" r="28" fill="#e8f1ff" stroke="#5489ca" stroke-width="2"/>
+<text x="136" y="312.16" font-size="24" font-weight="600" fill="#2058a3">x₃</text>
+<text x="440" y="34.480000000000004" font-size="22" font-weight="700" fill="#096b60">隐藏层</text>
+<circle cx="440" cy="86" r="28" fill="#def6ef" stroke="#329b8b" stroke-width="2"/>
+<text x="440" y="94.16" font-size="24" font-weight="600" fill="#096b60">h₁</text>
+<circle cx="440" cy="166" r="28" fill="#def6ef" stroke="#329b8b" stroke-width="2"/>
+<text x="440" y="174.16" font-size="24" font-weight="600" fill="#096b60">h₂</text>
+<circle cx="440" cy="246" r="28" fill="#def6ef" stroke="#329b8b" stroke-width="2"/>
+<text x="440" y="254.16" font-size="24" font-weight="600" fill="#096b60">h₃</text>
+<circle cx="440" cy="326" r="28" fill="#def6ef" stroke="#329b8b" stroke-width="2"/>
+<text x="440" y="334.16" font-size="24" font-weight="600" fill="#096b60">h₄</text>
+<text x="744" y="34.480000000000004" font-size="22" font-weight="700" fill="#904911">输出层</text>
+<circle cx="744" cy="142" r="28" fill="#fff1d9" stroke="#cc8631" stroke-width="2"/>
+<text x="744" y="150.16" font-size="24" font-weight="600" fill="#904911">y₁</text>
+<circle cx="744" cy="270" r="28" fill="#fff1d9" stroke="#cc8631" stroke-width="2"/>
+<text x="744" y="278.16" font-size="24" font-weight="600" fill="#904911">y₂</text>
+</svg>

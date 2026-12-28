@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="496" height="452" viewBox="0 0 496 452" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<title>自下而上读取编码器层。多头自注意力和前馈网络后各有一次残差连接与层归一化。</title>
+<rect width="100%" height="100%" rx="12" fill="#f9fbfe"/>
+<polyline points="206,369 402,369 402,260 339,260" fill="none" stroke="#7387a1" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 4"/><path fill="#7387a1" d="M331 260 l10 4.6 l0 -9.2 Z"/>
+<polyline points="206,225 402,225 402,116 339,116" fill="none" stroke="#7387a1" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 4"/><path fill="#7387a1" d="M331 116 l10 4.6 l0 -9.2 Z"/>
+<polyline points="206,381 206,363" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M206 355 l-4.6 10 l9.2 0 Z"/>
+<polyline points="206,309 206,291" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M206 283 l-4.6 10 l9.2 0 Z"/>
+<polyline points="206,237 206,219" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M206 211 l-4.6 10 l9.2 0 Z"/>
+<polyline points="206,165 206,147" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M206 139 l-4.6 10 l9.2 0 Z"/>
+<polyline points="206,93 206,75" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M206 67 l-4.6 10 l9.2 0 Z"/>
+<rect x="82" y="382" width="248" height="44" rx="10" fill="#e7f1ff" stroke="#6695cf" stroke-width="1.6"/>
+<text x="206" y="410.12" font-size="18" font-weight="600" fill="#255593">输入</text>
+<rect x="82" y="310" width="248" height="44" rx="10" fill="#e0f5f0" stroke="#45a594" stroke-width="1.6"/>
+<text x="206" y="338.12" font-size="18" font-weight="600" fill="#11665e">多头自注意力</text>
+<rect x="82" y="238" width="248" height="44" rx="10" fill="#eef2f8" stroke="#849bb5" stroke-width="1.6"/>
+<text x="206" y="266.12" font-size="18" font-weight="600" fill="#31465f">Add &amp; Norm</text>
+<rect x="82" y="166" width="248" height="44" rx="10" fill="#efeaff" stroke="#9a87cf" stroke-width="1.6"/>
+<text x="206" y="194.12" font-size="18" font-weight="600" fill="#5e4399">前馈神经网络</text>
+<rect x="82" y="94" width="248" height="44" rx="10" fill="#eef2f8" stroke="#849bb5" stroke-width="1.6"/>
+<text x="206" y="122.12" font-size="18" font-weight="600" fill="#31465f">Add &amp; Norm</text>
+<rect x="82" y="22" width="248" height="44" rx="10" fill="#fff0d6" stroke="#d79a4d" stroke-width="1.6"/>
+<text x="206" y="50.12" font-size="18" font-weight="600" fill="#914914">编码结果</text>
+<text x="425" y="319.60" font-size="15" font-weight="500" fill="#546b88">残差</text>
+<text x="425" y="175.60" font-size="15" font-weight="500" fill="#546b88">残差</text>
+</svg>

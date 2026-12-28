@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="326" viewBox="0 0 880 326" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<title>四个注意力头并行处理输入，拼接各头的结果后做线性变换。</title>
+<rect width="100%" height="100%" rx="12" fill="#f9fbfe"/>
+<polyline points="380,71 380,92 125,92 125,122" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M125 130 l4.6 -10 l-9.2 0 Z"/>
+<polyline points="420,71 420,109 335,109 335,122" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M335 130 l4.6 -10 l-9.2 0 Z"/>
+<polyline points="460,71 460,109 545,109 545,122" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M545 130 l4.6 -10 l-9.2 0 Z"/>
+<polyline points="500,71 500,92 755,92 755,122" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M755 130 l4.6 -10 l-9.2 0 Z"/>
+<polyline points="125,184 125,227 380,227 380,239" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M380 247 l4.6 -10 l-9.2 0 Z"/>
+<polyline points="335,184 335,207 420,207 420,239" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M420 247 l4.6 -10 l-9.2 0 Z"/>
+<polyline points="545,184 545,207 460,207 460,239" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M460 247 l4.6 -10 l-9.2 0 Z"/>
+<polyline points="755,184 755,227 500,227 500,239" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M500 247 l4.6 -10 l-9.2 0 Z"/>
+<polyline points="542,274 556,274" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M564 274 l-10 -4.6 l0 9.2 Z"/>
+<polyline points="736,274 750,274" fill="none" stroke="#4f6b88" stroke-width="2.3" stroke-linejoin="round" /><path fill="#4f6b88" d="M758 274 l-10 -4.6 l0 9.2 Z"/>
+<rect x="349" y="18" width="182" height="52" rx="10" fill="#e7f1ff" stroke="#6695cf" stroke-width="1.6"/>
+<text x="440" y="50.46" font-size="19" font-weight="600" fill="#255593">输入 X</text>
+<rect x="44" y="131" width="162" height="52" rx="10" fill="#e0f5f0" stroke="#45a594" stroke-width="1.6"/>
+<text x="125" y="163.46" font-size="19" font-weight="600" fill="#11665e">Head 1</text>
+<rect x="254" y="131" width="162" height="52" rx="10" fill="#e0f5f0" stroke="#45a594" stroke-width="1.6"/>
+<text x="335" y="163.46" font-size="19" font-weight="600" fill="#11665e">Head 2</text>
+<rect x="464" y="131" width="162" height="52" rx="10" fill="#e0f5f0" stroke="#45a594" stroke-width="1.6"/>
+<text x="545" y="163.46" font-size="19" font-weight="600" fill="#11665e">Head 3</text>
+<rect x="674" y="131" width="162" height="52" rx="10" fill="#e0f5f0" stroke="#45a594" stroke-width="1.6"/>
+<text x="755" y="163.46" font-size="19" font-weight="600" fill="#11665e">Head 4</text>
+<rect x="339" y="248" width="202" height="52" rx="10" fill="#efeaff" stroke="#9a87cf" stroke-width="1.6"/>
+<text x="440" y="280.46" font-size="19" font-weight="600" fill="#5e4399">Concat 拼接</text>
+<rect x="565" y="248" width="170" height="52" rx="10" fill="#eef2f8" stroke="#849bb5" stroke-width="1.6"/>
+<text x="650" y="280.12" font-size="18" font-weight="600" fill="#31465f">Linear 线性变换</text>
+<rect x="759" y="248" width="102" height="52" rx="10" fill="#fff0d6" stroke="#d79a4d" stroke-width="1.6"/>
+<text x="810" y="280.46" font-size="19" font-weight="600" fill="#914914">输出</text>
+</svg>

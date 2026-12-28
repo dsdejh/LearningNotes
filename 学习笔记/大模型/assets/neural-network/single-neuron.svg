@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="312" viewBox="0 0 880 312" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<title>各输入乘以对应权重后求和，加上偏置，再经过激活函数得到输出</title>
+<rect width="880" height="312" rx="12" fill="#f9fbfe"/>
+<rect x="26" y="33" width="134" height="50" rx="10" fill="#e8f1ff" stroke="#5489ca" stroke-width="1.6"/>
+<text x="93" y="64.8" font-size="20" font-weight="600" fill="#2058a3">输入 x₁</text>
+<polyline points="160,58 365.63,137.65" fill="none" stroke="#587fa9" stroke-width="2.4" stroke-linejoin="round"/><polygon points="373.84,140.83 361.79,141.47 365.37,132.24" fill="#587fa9"/>
+<rect x="206" y="77.9604743083004" width="104" height="36" rx="18" fill="#eff3f8" stroke="#7691ad" stroke-width="1.6"/>
+<text x="258" y="101.7404743083004" font-size="17" font-weight="600" fill="#244260">权重 w₁</text>
+<rect x="26" y="131" width="134" height="50" rx="10" fill="#e8f1ff" stroke="#5489ca" stroke-width="1.6"/>
+<text x="93" y="162.8" font-size="20" font-weight="600" fill="#2058a3">输入 x₂</text>
+<polyline points="160,156 362.2,156" fill="none" stroke="#587fa9" stroke-width="2.4" stroke-linejoin="round"/><polygon points="371,156 360,160.95 360,151.05" fill="#587fa9"/>
+<rect x="206" y="138" width="104" height="36" rx="18" fill="#eff3f8" stroke="#7691ad" stroke-width="1.6"/>
+<text x="258" y="161.78" font-size="17" font-weight="600" fill="#244260">权重 w₂</text>
+<rect x="26" y="229" width="134" height="50" rx="10" fill="#e8f1ff" stroke="#5489ca" stroke-width="1.6"/>
+<text x="93" y="260.8" font-size="20" font-weight="600" fill="#2058a3">输入 x₃</text>
+<polyline points="160,254 365.63,174.35" fill="none" stroke="#587fa9" stroke-width="2.4" stroke-linejoin="round"/><polygon points="373.84,171.17 365.37,179.76 361.79,170.53" fill="#587fa9"/>
+<rect x="206" y="198.0395256916996" width="104" height="36" rx="18" fill="#eff3f8" stroke="#7691ad" stroke-width="1.6"/>
+<text x="258" y="221.8195256916996" font-size="17" font-weight="600" fill="#244260">权重 w₃</text>
+<rect x="357" y="17" width="112" height="46" rx="10" fill="#fff1d9" stroke="#cc8631" stroke-width="1.6"/>
+<text x="413" y="46.46" font-size="19" font-weight="600" fill="#904911">偏置 b</text>
+<polyline points="413,63 413,105.2" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="413,114 408.05,103 417.95,103" fill="#526f90"/>
+<circle cx="413" cy="156" r="40" fill="#def6ef" stroke="#329b8b" stroke-width="2"/>
+<text x="413" y="168.24" font-size="36" font-weight="600" fill="#096b60">Σ</text>
+<polyline points="454,156 512.2,156" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="521,156 510,160.95 510,151.05" fill="#526f90"/>
+<rect x="522" y="128" width="162" height="56" rx="12" fill="#def6ef" stroke="#329b8b" stroke-width="1.6"/>
+<text x="603" y="162.8" font-size="20" font-weight="600" fill="#096b60">激活函数 f</text>
+<polyline points="684,156 731.2,156" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="740,156 729,160.95 729,151.05" fill="#526f90"/>
+<rect x="741" y="128" width="116" height="56" rx="12" fill="#fff1d9" stroke="#cc8631" stroke-width="1.6"/>
+<text x="799" y="162.8" font-size="20" font-weight="600" fill="#904911">输出 y</text>
+<text x="413" y="231.12" font-size="18" font-weight="600" fill="#096b60">加权求和</text>
+</svg>

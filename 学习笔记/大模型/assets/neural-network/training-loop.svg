@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<title>训练流程。未满足停止条件时继续输入训练数据，满足条件时结束训练。</title>
+<rect width="880" height="420" rx="12" fill="#f9fbfe"/>
+<rect x="76" y="25" width="210" height="58" rx="29" fill="#eff3f8" stroke="#7691ad" stroke-width="1.6"/>
+<text x="181" y="60.46" font-size="19" font-weight="600" fill="#244260">初始化权重和偏置</text>
+<rect x="357" y="25" width="210" height="58" rx="10" fill="#e8f1ff" stroke="#5489ca" stroke-width="1.6"/>
+<text x="462" y="60.46" font-size="19" font-weight="600" fill="#2058a3">输入训练数据</text>
+<rect x="638" y="18" width="210" height="72" rx="10" fill="#e8f1ff" stroke="#5489ca" stroke-width="1.6"/>
+<text x="743" y="46.8" font-size="20" font-weight="600" fill="#2058a3">前向传播</text>
+<text x="743" y="73.78" font-size="17" font-weight="400" fill="#2058a3">得到预测结果</text>
+<rect x="638" y="179" width="210" height="58" rx="10" fill="#def6ef" stroke="#329b8b" stroke-width="1.6"/>
+<text x="743" y="214.46" font-size="19" font-weight="600" fill="#096b60">计算损失函数</text>
+<rect x="357" y="172" width="210" height="72" rx="10" fill="#def6ef" stroke="#329b8b" stroke-width="1.6"/>
+<text x="462" y="200.8" font-size="20" font-weight="600" fill="#096b60">反向传播</text>
+<text x="462" y="227.78" font-size="17" font-weight="400" fill="#096b60">计算梯度</text>
+<rect x="76" y="179" width="210" height="58" rx="10" fill="#def6ef" stroke="#329b8b" stroke-width="1.6"/>
+<text x="181" y="214.46" font-size="19" font-weight="600" fill="#096b60">更新权重和偏置</text>
+<polygon points="181,276 306,338 181,400 56,338" fill="#fff1d9" stroke="#cc8631" stroke-width="1.8"/>
+<text x="181" y="343.78" font-size="17" font-weight="600" fill="#904911">满足停止条件？</text>
+<rect x="357" y="309" width="210" height="58" rx="29" fill="#def6ef" stroke="#329b8b" stroke-width="1.6"/>
+<text x="462" y="344.46" font-size="19" font-weight="600" fill="#096b60">训练完成</text>
+<polyline points="286,54 347.2,54" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="356,54 345,58.95 345,49.05" fill="#526f90"/>
+<polyline points="567,54 628.2,54" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="637,54 626,58.95 626,49.05" fill="#526f90"/>
+<polyline points="743,90 743,169.2" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="743,178 738.05,167 747.95,167" fill="#526f90"/>
+<polyline points="638,208 576.8,208" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="568,208 579,203.05 579,212.95" fill="#526f90"/>
+<polyline points="357,208 295.8,208" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="287,208 298,203.05 298,212.95" fill="#526f90"/>
+<polyline points="181,237 181,266.2" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="181,275 176.05,264 185.95,264" fill="#526f90"/>
+<polyline points="306,338 347.2,338" fill="none" stroke="#526f90" stroke-width="2.4" stroke-linejoin="round"/><polygon points="356,338 345,342.95 345,333.05" fill="#526f90"/>
+<text x="332" y="322.12" font-size="18" font-weight="600" fill="#096b60">是</text>
+<polyline points="56,338 25,338 25,126 462,126 462,92.8" fill="none" stroke="#a3611c" stroke-width="2.4" stroke-linejoin="round"/><polygon points="462,84 466.95,95 457.05,95" fill="#a3611c"/>
+<text x="50" y="295.12" font-size="18" font-weight="600" fill="#904911">否</text>
+</svg>

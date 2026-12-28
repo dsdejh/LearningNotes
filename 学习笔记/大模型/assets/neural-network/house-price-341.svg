@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="377" viewBox="0 0 880 377" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<title>房价预测网络，三个房屋特征经四个隐藏神经元得到一个预测值</title>
+<rect width="880" height="377" rx="12" fill="#f9fbfe"/>
+<polyline points="213,108 403.91,88.81" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.08,88.09 402.53,93.02 401.72,84.96" fill="#7495ba"/>
+<polyline points="213,108 404.55,158.72" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.51,160.57 401.78,162.18 403.85,154.35" fill="#7495ba"/>
+<polyline points="213,108 407.5,230.18" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="413.59,234.01 403.82,232.65 408.13,225.8" fill="#7495ba"/>
+<polyline points="213,108 411.31,304.04" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="416.43,309.1 407.19,305.65 412.88,299.89" fill="#7495ba"/>
+<polyline points="213,206 406.71,100.1" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="413.03,96.65 407.07,104.52 403.19,97.41" fill="#7495ba"/>
+<polyline points="213,206 404.17,171.08" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.25,169.78 403.12,175.38 401.67,167.42" fill="#7495ba"/>
+<polyline points="213,206 404.17,240.92" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.25,242.22 401.67,244.58 403.12,236.62" fill="#7495ba"/>
+<polyline points="213,206 406.71,311.9" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="413.03,315.35 403.19,314.59 407.07,307.48" fill="#7495ba"/>
+<polyline points="213,304 411.31,107.96" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="416.43,102.9 412.88,112.11 407.19,106.35" fill="#7495ba"/>
+<polyline points="213,304 407.5,181.82" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="413.59,177.99 408.13,186.2 403.82,179.35" fill="#7495ba"/>
+<polyline points="213,304 404.55,253.28" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.51,251.43 403.85,257.65 401.78,249.82" fill="#7495ba"/>
+<polyline points="213,304 403.91,323.19" fill="none" stroke="#7495ba" stroke-width="1.8" stroke-linejoin="round"/><polygon points="411.08,323.91 401.72,327.04 402.53,318.98" fill="#7495ba"/>
+<polyline points="466.45,97.89 660.43,185.05" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="667,188 657.13,188.01 660.45,180.62" fill="#4b908c"/>
+<polyline points="468.68,170.3 659.88,198.93" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="667,200 657.5,202.67 658.7,194.66" fill="#4b908c"/>
+<polyline points="468.68,241.7 659.88,213.07" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="667,212 658.7,217.34 657.5,209.33" fill="#4b908c"/>
+<polyline points="466.45,314.11 660.43,226.95" fill="none" stroke="#4b908c" stroke-width="1.8" stroke-linejoin="round"/><polygon points="667,224 660.45,231.38 657.13,223.99" fill="#4b908c"/>
+<text x="136" y="34.480000000000004" font-size="22" font-weight="700" fill="#2058a3">输入层</text>
+<rect x="60" y="81" width="152" height="54" rx="12" fill="#e8f1ff" stroke="#5489ca" stroke-width="1.6"/>
+<text x="136" y="115.14" font-size="21" font-weight="600" fill="#2058a3">房屋面积</text>
+<rect x="60" y="179" width="152" height="54" rx="12" fill="#e8f1ff" stroke="#5489ca" stroke-width="1.6"/>
+<text x="136" y="213.14" font-size="21" font-weight="600" fill="#2058a3">房屋楼层</text>
+<rect x="60" y="277" width="152" height="54" rx="12" fill="#e8f1ff" stroke="#5489ca" stroke-width="1.6"/>
+<text x="136" y="311.14" font-size="21" font-weight="600" fill="#2058a3">房屋房龄</text>
+<text x="440" y="34.480000000000004" font-size="22" font-weight="700" fill="#096b60">隐藏层</text>
+<circle cx="440" cy="86" r="28" fill="#def6ef" stroke="#329b8b" stroke-width="2"/>
+<text x="440" y="94.16" font-size="24" font-weight="600" fill="#096b60">h₁</text>
+<circle cx="440" cy="166" r="28" fill="#def6ef" stroke="#329b8b" stroke-width="2"/>
+<text x="440" y="174.16" font-size="24" font-weight="600" fill="#096b60">h₂</text>
+<circle cx="440" cy="246" r="28" fill="#def6ef" stroke="#329b8b" stroke-width="2"/>
+<text x="440" y="254.16" font-size="24" font-weight="600" fill="#096b60">h₃</text>
+<circle cx="440" cy="326" r="28" fill="#def6ef" stroke="#329b8b" stroke-width="2"/>
+<text x="440" y="334.16" font-size="24" font-weight="600" fill="#096b60">h₄</text>
+<text x="744" y="34.480000000000004" font-size="22" font-weight="700" fill="#904911">输出层</text>
+<rect x="668" y="179" width="152" height="54" rx="12" fill="#fff1d9" stroke="#cc8631" stroke-width="1.6"/>
+<text x="744" y="213.14" font-size="21" font-weight="600" fill="#904911">预测房价</text>
+</svg>
